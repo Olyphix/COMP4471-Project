@@ -12,7 +12,7 @@ A letter-layout prompt from the [TextFLUX](https://github.com/yyyyyxie/textflux)
 
 ```
 Manga109 page
- ├─ 1. SFX polygons + Japanese text   (COO ground truth here; DBNet++ + TRBA for unseen pages)
+ ├─ 1. SFX polygons + Japanese text   (input; COO ground truth here. Not included: a detector/recognizer such as DBNet++ + TRBA)
  ├─ 2. English word per SFX           (page-aware VLM translation, translate_sfx.py --cond PAGE)
  ├─ 3. Calligrapher, glyph mode       (polygon mask; erase + write in one pass)
  └─ 4. paste back inside the mask
@@ -100,6 +100,7 @@ python judge_sfx.py --out /path/to/out/eval --run calligrapher=/path/to/out/benc
 | ours, seed 0 | 384 | 0.814 | 0.049 |
 | ours, best of 2 (auto-selected) | 384 | 0.847 | 0.044 |
 | ours, accepted only (75% yield) | 288 | 0.919 | 0.000 |
+| ours without glyph layout (plain Calligrapher), seed 0 | 384 | 0.822 | 0.091 |
 | naive Arial overlay | 384 | 0.963 | 0.359 |
 | untouched originals | 384 | 0.017 | 0.768 |
 
