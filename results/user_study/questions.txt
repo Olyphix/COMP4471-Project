@@ -1,0 +1,9 @@
+For each image: LEFT is the original Japanese manga panel, RIGHT is an
+automatic translation of the sound effect into English (the intended word is printed below).
+Rate 1 (worst) to 5 (best):
+
+1. Style: how well does the English lettering match the look of the original Japanese
+   sound effect (stroke shape, thickness, texture, energy)?
+2. Residual: how free is the result of leftover Japanese strokes or other artifacts?
+   (1 = lots of leftovers, 5 = none)
+3. Readability: how easily can you read the English text?

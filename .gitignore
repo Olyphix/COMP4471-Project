@@ -1,0 +1,14 @@
+# data and outputs that must not be redistributed (Manga109 art) or are regenerated
+Manga109*/
+images/
+calli_out/
+*.jpg
+*.png
+cache.jsonl
+sfx_manifest.jsonl
+sfx_glossary_janmitsuko.tsv
+# local
+__pycache__/
+*.pyc
+.vscode/
+.env

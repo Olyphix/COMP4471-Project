@@ -1,0 +1,10 @@
+# Rendering (GPU server). Install Calligrapher's own environment first (its env.yml), then:
+diffusers==0.33.0
+torch==2.5.0
+peft==0.15.2
+accelerate==1.6.0
+safetensors
+# All scripts
+numpy
+opencv-python
+pillow
