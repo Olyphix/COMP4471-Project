@@ -1,6 +1,10 @@
 MIT License
 
+<<<<<<< HEAD
 Copyright (c) 2026 Muhammad Osman MUSA
+=======
+Copyright (c) 2026 MUSA, Muhammad Osman
+>>>>>>> 855231a18b260bedb0238dda7daf1500570d83a7
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,6 +23,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+<<<<<<< HEAD
 
 ---------------------------------------------------------------------------
 The MIT license covers the code in src/ and the files written for this project
@@ -28,3 +33,5 @@ The MIT license covers the code in src/ and the files written for this project
 - Manga109 images (not included; see https://manga109.org);
 - third-party models (Calligrapher, FLUX.1-Fill-dev, SigLIP, TextFLUX LoRA),
   which keep their own licenses.
+=======
+>>>>>>> 855231a18b260bedb0238dda7daf1500570d83a7
