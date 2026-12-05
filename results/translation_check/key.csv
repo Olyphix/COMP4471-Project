@@ -1,0 +1,51 @@
+item,id,ja,word1,word2,source1,source2,same,page_word,text_word,page_kind,page_depicts,page_source
+1,Hamlet_p123_10003c80,どおーん,KA-BOOM,BOOOM,page,text,False,KA-BOOM,BOOOM,giongo,cannon blast launching someone into the air,model
+2,Saisoku_p081_1000b3fd,ガゴオオ,RUMBLE,GROOOAR,page,text,False,RUMBLE,GROOOAR,giongo,loud rumble of the wooden cart speeding downhill,model
+3,AppareKappore_p068_10000d58,しゅわわわわわ,SIZZLE,FSSSSH,page,text,False,SIZZLE,FSSSSH,giongo,massive fizzing as water across town vaporizes,model
+4,BurariTessenTorimonocho_p031_10001f28,ガーッハハハ,GAHAHAHA,BWAHAHA,text,page,False,BWAHAHA,GAHAHAHA,giseigo,"boisterous, arrogant laughter",model
+5,DollGun_p033_10002610,ズダァアン,KA-THOOM,WHAM,text,page,False,WHAM,KA-THOOM,giongo,a heavy shockwave impact blowing the target away,model
+6,GarakutayaManta_p045_1000375f,パァア~ン,KA-BOOM,BAAAANG,page,text,False,KA-BOOM,BAAAANG,giongo,a massive resounding explosion,model
+7,Jyovolley_p047_10005bb9,パァン,SMACK,BANG,page,text,False,SMACK,BANG,giongo,sharp sound of digging a volleyball,model
+8,SeisinkiVulnus_p026_1000baa2,ズアアー・,ZWAAAH,FWOOSH,text,page,False,FWOOSH,ZWAAAH,giongo,a sudden dramatic surge of radiant power and presence,model
+9,MAD_STONE_p013_10007001,ウァンン,WAAHN,VROOOOM,text,page,False,VROOOOM,WAAHN,giongo,lead motorcycle engine roaring during a wheelie,model
+10,Saisoku_p096_1000b46c,ドギャ,KRAK,VROOOM,text,page,False,VROOOM,KRAK,giongo,kart violently launching forward with explosive speed,model
+11,BurariTessenTorimonocho_p028_10001f1d,ぶらり,DANGLE,STROLL,text,page,False,STROLL,DANGLE,gitaigo,strolling in casually or nonchalantly,model
+12,HarukaRefrain_p009_100045e3,キキキキキ,SCREECH,SKREEEE,page,text,False,SCREECH,SKREEEE,giongo,tires screeching as the car brakes suddenly,model
+13,MutekiBoukenSyakuma_p029_100091da,ザバァァ・・・,SPLAAASH,SPLASH,text,page,False,SPLASH,SPLAAASH,giongo,massive splash of water as giant fish breaches,model
+14,UltraEleven_p110_1000e39f,ウワァァアァァアッ,WAAAAAH,ROAAAR,text,page,False,ROAAAR,WAAAAAH,giseigo,massive roar of the cheering crowd,model
+15,DollGun_p020_100025c7,ザシュ,SLASH,,both,,True,SLASH,SLASH,giongo,"a sharp, forceful slash cutting through the enemy",model
+16,MadouTaiga_p053_10007279,バタ,CHOP,THUD,page,text,False,CHOP,THUD,giongo,rhythmic chopping sound of helicopter blades,model
+17,KuroidoGanka_p025_1000626d,ビュッ,SWOOSH,WHOOSH,page,text,False,SWOOSH,WHOOSH,giongo,swift fling through the air,model
+18,BurariTessenTorimonocho_p089_10002042,バギャ,KRAK,CRUNCH,text,page,False,CRUNCH,KRAK,giongo,violent crunch or harsh snapping impact,model
+19,LancelotFullThrottle_p082_10006976,ゴゴゴゴゴ,RUMBLE,,both,,True,RUMBLE,RUMBLE,gitaigo,"ominous, looming threat creeping up behind someone",model
+20,Akuhamu_p059_10000913,ドーン,KA-BOOM,BOOOM,page,text,False,KA-BOOM,BOOOM,giongo,massive explosion or mushroom cloud blast,model
+21,SonokiDeABC_p037_1000c19c,バキィ,CRAAACK,CRACK,text,page,False,CRACK,CRAAACK,giongo,a heavy bone-cracking punch landing,model
+22,Saisoku_p020_1000b1df,ゴッ,WHAM,ROAR,text,page,False,ROAR,WHAM,giongo,heavy roaring rush of air and speed,retry
+23,ARMS_p024_100000af,ドドド,RUMBLE,,both,,True,RUMBLE,RUMBLE,giongo,"ominous, heavy, rhythmic thrumming of alien machinery",model
+24,LancelotFullThrottle_p084_10006981,ズザザザー,SKRRRRSH,SKRRRCH,text,page,False,SKRRRCH,SKRRRRSH,giongo,skidding to a sliding halt,model
+25,YumeNoKayoiji_p091_1000eea0,バシッ☆,CRACK,WHAP,page,text,False,CRACK,WHAP,giongo,a sharp crack of energy striking out,model
+26,HealingPlanet_p004_10004755,タン,TAP,STEP,text,page,False,STEP,TAP,giongo,foot planting firmly to kick off the ground,model
+27,RisingGirl_p051_1000affd,ワー,WAAAH,CHEER,text,page,False,CHEER,WAAAH,giseigo,massive roar of the stadium crowd,retry
+28,GinNoChimera_p092_10003a61,ピッ,BEEP,PING,text,page,False,PING,BEEP,giongo,sharp activation of a psychic grid,model
+29,AppareKappore_p091_10000dd8,ドガアアアア,KABOOOOM,KA-BOOM,text,page,False,KA-BOOM,KABOOOOM,giongo,colossal explosion near Earth,model
+30,SeisinkiVulnus_p023_1000ba95,グクアアァーー,ROAAAR,GRAAAAH,page,text,False,ROAAAR,GRAAAAH,giseigo,a furious roar of rage from the giant adversary,model
+31,Jyovolley_p030_10005b7b,バァン,BAAANG,BAM,text,page,False,BAM,BAAANG,giongo,heavy reverberating hit of a volleyball,model
+32,GOOD_KISS_Ver2_p065_100031c6,パアアアアン,VROOOM,BAAAAANG,page,text,False,VROOOM,BAAAAANG,giongo,dirt bike engines buzzing and accelerating away,model
+33,YoumaKourin_p090_1000eb09,ビリビリ,ZZZT,RIIIP,text,page,False,RIIIP,ZZZT,giongo,clothes tearing violently,model
+34,Saisoku_p090_1000b44f,バキッ,CRACK,,both,,True,CRACK,CRACK,giongo,a brutal punch striking a face,model
+35,NichijouSoup_p068_100099d7,バッシャアアアン,SPLAAASH,SPLAAAASH,page,text,False,SPLAAASH,SPLAAAASH,giongo,a huge splash of water thrown from a bucket,model
+36,AkkeraKanjinchou_p065_100005d9,ギュオン!,VROOM,THRUM,text,page,False,THRUM,VROOM,giongo,powerful resonant biwa strum,model
+37,DollGun_p021_100025c9,ガシャアア,CRAAASH,SMASH,text,page,False,SMASH,CRAAASH,giongo,prosthetic arm being crushed with a metallic smash,model
+38,RisingGirl_p037_1000afc7,ガシュガシュガシュ,CHOMP,CLATTER,text,page,False,CLATTER,CHOMP,giongo,"loud, overwhelming roar of the speeding steam train",model
+39,GarakutayaManta_p092_1000396a,ドーン,THOOM,BOOOM,page,text,False,THOOM,BOOOM,giongo,heavy impact of a drop pod landing,model
+40,RisingGirl_p090_1000b072,ザッ,SHF,SWISH,text,page,False,SWISH,SHF,giongo,swiftly dropping down into starting crouch position,model
+41,BEMADER_P_p073_100011a7,うわああああ,WAAAH,WAAAAAH,text,page,False,WAAAAAH,WAAAH,giseigo,long scream while flying backward,retry
+42,GOOD_KISS_Ver2_p060_100031a9,パアアアン,BRAAAP,BAAAANG,page,text,False,BRAAAP,BAAAANG,giongo,dirt bike engine roaring along the road,model
+43,Saisoku_p005_1000b107,ア,AH,WAIL,text,page,False,WAIL,AH,giongo,screaming high-revving engine sound,model
+44,LancelotFullThrottle_p009_10006643,ズガガーン,KABOOM,KA-BOOOM,page,text,False,KABOOM,KA-BOOOM,giongo,massive self-destruct explosion,retry
+45,AosugiruHaru_p029_10000a07,デーン!!!,TA-DAAA,CRASH,text,page,False,CRASH,TA-DAAA,giongo,dramatic crash of someone flying and wiping out,retry
+46,WarewareHaOniDearu_p025_1000e4d8,パパーッ,HONK,,both,,True,HONK,HONK,giongo,car horn blaring at a pedestrian,model
+47,RisingGirl_p056_1000b00a,オオー!,ROAAAR,OOOH,page,text,False,ROAAAR,OOOH,giseigo,roar of the crowd cheering in awe,model
+48,ARMS_p016_1000007c,グオッ,VROOM,GROAR,page,text,False,VROOM,GROAR,giongo,powerful rush of a climbing aircraft,model
+49,HanzaiKousyouninMinegishiEitarou_p057_100040ae,ドスウン,THOOOMP,KA-THUD,text,page,False,KA-THUD,THOOOMP,giongo,"massive, heavy body crashing down",model
+50,MutekiBoukenSyakuma_p032_100091ea,ドドドド,THUMP,RUMBLE,page,text,False,THUMP,RUMBLE,giongo,multiple arrows striking heavily into a body,model

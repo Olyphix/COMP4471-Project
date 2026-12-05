@@ -1,0 +1,81 @@
+/**
+ * Builds the translator-check Google Form from x001.jpg ... in a Drive folder.
+ * Made by trans_check.py build (the word lists below come from key.csv, in the order shown
+ * to raters; which word came from which translator is NOT in this file).
+ *
+ * 1. Upload all xNNN.jpg images to a Google Drive folder.
+ * 2. Paste that folder's ID below (the part after /folders/ in its URL).
+ * 3. Run buildForm() and approve the permissions prompt.
+ * 4. Open the Execution log for the edit link, the link to send out, and the responses sheet.
+ * 5. When done: in the responses sheet, File > Download > CSV, save it as responses.csv
+ *    next to key.csv, then run: python trans_check.py analyze --dir <that folder>
+ */
+
+const FOLDER_ID = 'PASTE_FOLDER_ID_HERE';
+const FORM_TITLE = 'Choosing English sound effects for manga';
+
+const DESCRIPTION =
+  'An English edition of a manga replaces each Japanese sound effect with an English one, ' +
+  'drawn in the same place. Each image shows one Japanese sound effect outlined in red: first ' +
+  'its panel, then the whole page below it for the story context. Below it are one or two English words that ' +
+  'could replace it.\n\n' +
+  'For each word: could an English edition reasonably letter this word here? Judge whether ' +
+  'it fits what is happening in the scene (the sound, action or feeling), not the spelling ' +
+  'style: BOOM and BOOOM count as the same choice.\n\n' +
+  'When there are two words, also say which one fits the scene better, or that they are about ' +
+  'the same.\n\n' +
+  'The Japanese is given for those who read it; you do not need to. ' +
+  'Takes about 15-20 minutes. Please do not discuss the answers with anyone.';
+
+const ITEMS = __ITEMS__;
+
+function buildForm() {
+  const blobs = {};
+  const it = DriveApp.getFolderById(FOLDER_ID).getFiles();
+  while (it.hasNext()) {
+    const f = it.next();
+    const m = f.getName().match(/^x(\d+)\.jpe?g$/i);
+    if (m) blobs[parseInt(m[1], 10)] = f.getBlob();
+  }
+  const missing = ITEMS.filter(x => !blobs[x.n]).map(x => x.n);
+  if (missing.length) throw new Error('Missing images in the folder for items: ' + missing.join(', '));
+
+  const form = FormApp.create(FORM_TITLE)
+    .setDescription(DESCRIPTION)
+    .setCollectEmail(false);
+  form.addTextItem().setTitle('Your name or initials').setRequired(true);
+
+  ITEMS.forEach((x, i) => {
+    form.addSectionHeaderItem().setTitle(`Sound effect ${i + 1} of ${ITEMS.length}`);  // same page, no Next button
+    form.addImageItem()
+      .setTitle(`Japanese: ${x.ja}`)
+      .setImage(blobs[x.n])
+      .setWidth(740)
+      .setAlignment(FormApp.Alignment.CENTER);
+    // Titles "X<n> ..." become the response columns read by trans_check.py analyze.
+    const two = !!x.w2;
+    form.addMultipleChoiceItem()
+      .setTitle(`X${x.n} word 1 OK`)
+      .setHelpText(`${two ? 'Word 1' : 'Word'}: ${x.w1}  -  could an English edition reasonably letter this here?`)
+      .setChoiceValues(['Yes', 'No'])
+      .setRequired(true);
+    if (two) {
+      form.addMultipleChoiceItem()
+        .setTitle(`X${x.n} word 2 OK`)
+        .setHelpText(`Word 2: ${x.w2}  -  could an English edition reasonably letter this here?`)
+        .setChoiceValues(['Yes', 'No'])
+        .setRequired(true);
+      form.addMultipleChoiceItem()
+        .setTitle(`X${x.n} better`)
+        .setHelpText(`Which fits the scene better?  Word 1: ${x.w1}   Word 2: ${x.w2}`)
+        .setChoiceValues(['Word 1 fits better', 'Word 2 fits better', 'About the same'])
+        .setRequired(true);
+    }
+  });
+
+  Logger.log('Edit:      ' + form.getEditUrl());
+  Logger.log('Send out:  ' + form.getPublishedUrl());
+  const ss = SpreadsheetApp.create(FORM_TITLE + ' (responses)');
+  form.setDestination(FormApp.DestinationType.SPREADSHEET, ss.getId());
+  Logger.log('Responses: ' + ss.getUrl());
+}

@@ -30,11 +30,15 @@ Manga109 page
 | `src/make_study.py` | User-study images: shuffled, blind, original next to each result. |
 | `src/translate_sfx.py`, `src/sfx_context.py`, `src/apply_translations.py` | Page-aware SFX translation. Follows Lippmann et al., COLING 2025. |
 | `src/sfx_glossary.py`, `src/compare_runs.py` | Small hand glossary (fallback), and side-by-side comparison sheets. |
+| `src/trans_check.py`, `src/build_translation_form.gs.in` | Translator check: picks the SFX, builds the rater images and form, analyses the answers. |
 | `data/bench384_ids.txt` | The 384 benchmark SFX. |
 | `data/bench384_translations.tsv` | English targets, written from the Japanese text only. |
 | `data/bench384_manifest.jsonl` | Polygons, Japanese and English for the 384 SFX. |
+| `data/trans50_ids.txt` | The 50 SFX of the translator check. |
 | `results/bench384/` | Every judge reading (`items.csv`) and the summary table. |
 | `results/user_study/` | Answer key, the three questions, and the Google Apps Script that builds the form. |
+| `results/human_check/` | Judge validation: answer key, two humans' transcriptions summarised, form script, analysis script. |
+| `results/translation_check/` | Translator check: page-aware words vs text-only targets, rated by two people (names removed); key, answers, summary, the translator's raw outputs. |
 
 **Not included:** Manga109 images and any of our outputs, since every output contains Manga109 art. Manga109's license does not allow redistributing images, so get the dataset from [manga109.org](https://manga109.org) and regenerate the outputs with the scripts here.
 

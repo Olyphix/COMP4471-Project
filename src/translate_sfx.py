@@ -225,7 +225,7 @@ def main():
     ap.add_argument("--base-url", default="https://openrouter.ai/api/v1")
     ap.add_argument("--api-key-env", default="OPENROUTER_API_KEY")
     ap.add_argument("--extra", default="", help='extra JSON for the request body')
-    ap.add_argument("--max-tokens", type=int, default=4096,
+    ap.add_argument("--max-tokens", type=int, default=16384,
                     help="room for thinking models; raise if answers come back empty")
     ap.add_argument("--context", choices=["panel", "page"], default="panel",
                     help="image region for P/PD (page = the whole page; for an ablation)")
